@@ -1,0 +1,16 @@
+/target/
+/test-output/
+.project
+/.settings/
+/Logs/
+.classpath
+/src//test//resources//downloads/
+/src//test//java//sampletest/
+/src//test//resources//features//OM_UI_UserStory_data.feature
+/server.log
+/server1.log
+/src//test//resources//features//OM_UI_UserStory_data.feature
+/.idea/vcs.xml
+.feature/OM_UI_UserStory_data.feature
+/src//test//java//com//asg//cypress//runners//CypressRunnerTest.java
+/src//test//resources//config/
