@@ -168,9 +168,10 @@ public class RestSupport {
 
 	public  String EndpointURLwithNoqueryparam(String ResourceURL){	
 		try{
-		RestAssured.rootPath = Baseurl;		
+		RestAssured.rootPath = Baseurl;	
+		System.out.println("entered in restsupport");
  		url = RestAssured.rootPath + ResourceURL;
- 		scenario.write("End Point URL is" + url) ;
+ 		System.out.println("End Point URL is" + url) ;
 		}
     	catch(Exception e)
     	{
@@ -192,10 +193,16 @@ public class RestSupport {
         return response;
     }  
 	
-	public  Response postRequestwithouttoken(String Body, String path) throws IOException {				
+	public  Response postRequestwithouttoken(String path) throws IOException {				
 		try{
-		 response = given().contentType("application/json").body(Body)					
-				.when().post(path);
+			RequestSpecBuilder builder = new RequestSpecBuilder();
+			builder.addMultiPart("userName", "r119Captcha03@mailinator.com");
+			builder.addMultiPart("password", "rogers123");
+			RequestSpecification requestSpec = builder.build(); 
+			response = given().spec(requestSpec)
+			        		 .when().post(path);  	
+	// response = given().contentType("multipart/form-data").body(Body)					
+				//.when().post(path);
 		
 		}catch(Exception e)
     	{
@@ -346,9 +353,10 @@ public class RestSupport {
 
 			int actualStatusCode = response.getStatusCode();
 			System.out.println("inside http code assertion actual status"+actualStatusCode);
+			System.out.println ("Actual Response code is " + actualStatusCode +"  "  + "Expected Response Code" + expResponseCode);
 			Assert.assertEquals(expResponseCode,actualStatusCode);
 			logger.info("Actual Response code is " + actualStatusCode +"  "  + "Expected Response Code " + expResponseCode) ;
-			scenario.write ("Actual Response code is " + actualStatusCode +"  "  + "Expected Response Code" + expResponseCode);
+			System.out.println ("Actual Response code is " + actualStatusCode +"  "  + "Expected Response Code" + expResponseCode);
 		}
 		catch(Exception e)
         	{

@@ -96,10 +96,10 @@ public class AccountPageValidation {
 		Data= DataInputReader.ReadTestData("Solaris_Account", SheetName).get(TestData);
 		url= Restobject.EndpointURLwithNoqueryparam(ResourceURL);
 		System.out.println("Final URL"+url);
-		String[] columnnames = {Data.get("BPEmailAddress"),Data.get("BPPassword")};
-		String bodyparam = Requestobject.UserRequest(columnnames);		
-		response =Restobject.postRequestwithouttoken(bodyparam,url);
-		System.out.println("Response is" + response);
+		//String[] columnnames = {Data.get("BPEmailAddress"),Data.get("BPPassword")};
+		//String bodyparam = Requestobject.UserRequest(columnnames);		
+		response =Restobject.postRequestwithouttoken(url);
+		System.out.println("Response is" + response.prettyPrint());
 		return response;
 		
 	}

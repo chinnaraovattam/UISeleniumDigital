@@ -7,7 +7,7 @@ import cucumber.api.junit.Cucumber;
 @RunWith(Cucumber.class)
 	@CucumberOptions(
 
-		features = {"./src/test/resources/features/Validate Account overview Page with solaris account.feature"}
+		features = {"./src/test/resources/features"}
 		,glue={"com.rogers.myrogers.stepdefinitions"}
 			,plugin = {"html:target/site/cucumber-pretty",
 			        "json:target/cucumber.json"}
