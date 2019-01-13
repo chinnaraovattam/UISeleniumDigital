@@ -6,8 +6,6 @@
 #When: Some key actions
 #Then: To observe outcomes or validation
 
-
-
 #And,But: To enumerate more Given,When,Then steps
 
 #Scenario Outline: List of steps for data-driven as an Examples and <placeholder>
