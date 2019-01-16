@@ -8,8 +8,7 @@ import org.openqa.selenium.By;
 
 import com.jayway.restassured.response.Response;
 import com.rogers.myrogers.pageactions.Account_PageAction;
-import com.rogers.myrogers.pageactions.BSS_NewWirelessActivationChoosePhone_PageAction;
-import com.rogers.myrogers.pageactions.GenericActions;
+//import com.rogers.myrogers.pageactions.GenericActions;
 import com.rogers.myrogers.utilities.BaseUtil;
 import com.rogers.myrogers.utilities.DataInputReader;
 import com.rogers.myrogers.utilities.RequestBodyFormation;
@@ -26,7 +25,7 @@ public class AccountPageValidation {
 	public static String app="UI";
 	Account_PageAction Accountobject=null;
 	GenericWrappers genericwrappers=null;
-	GenericActions genericactions=null;
+	//GenericActions genericactions=null;
 	RestSupport Restobject=null;
 	RequestBodyFormation Requestobject=null;
 	public static String url;
@@ -41,7 +40,7 @@ public class AccountPageValidation {
 		
 		Accountobject= new Account_PageAction(baseUtil.getDriver());
 		genericwrappers= new GenericWrappers();
-		genericactions=new GenericActions();
+		//genericactions=new GenericActions();
 		PropertyConfigurator.configure("log4j.properties");
 		System.out.println("Inside stepdefinition constructor page object"+Accountobject.toString());
 		System.out.println("Inside stepdefinition constructor"+this.baseUtil.toString());

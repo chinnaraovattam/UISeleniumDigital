@@ -24,11 +24,11 @@ import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.chrome.ChromeDriver;
 import org.openqa.selenium.chrome.ChromeOptions;
 import org.openqa.selenium.firefox.FirefoxDriver;
-import org.testng.Assert;
+//import org.testng.Assert;
 
 import com.rogers.myrogers.utilities.BaseUtil;
 
-import code_gen_engine.KeywordsCoreFunctions;
+//import code_gen_engine.KeywordsCoreFunctions;
 import ru.yandex.qatools.ashot.AShot;
 import ru.yandex.qatools.ashot.Screenshot;
 import ru.yandex.qatools.ashot.shooting.ShootingStrategies;
